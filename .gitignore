@@ -1,0 +1,21 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Build artifacts & binaries
+/bin/
+*.exe
+*.out
+*.test
+coverage.out
+
+# Local scratch / agent workspaces
+prep/
+workspace/
+.sessions/
+
+# OS & editor files
+.DS_Store
+.idea/
+.vscode/
